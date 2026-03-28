@@ -1,0 +1,3 @@
+Week 1 complete!
+I learned: VS Code, Git, GitHub, Docker Desktop
+I can now create repos and push code.
